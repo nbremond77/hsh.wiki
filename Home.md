@@ -1,8 +1,8 @@
 # Project goals
 
-First goal: Follow-up the power consumption, the temperature, and other key parameters of my house.
+**First goal**: Follow-up the power consumption, the temperature, and other key parameters of my house.
 
-Second goal: Control some appliances in order to improve the energy efficiency, and maybe make life easier.
+**Second goal**: Control some appliances in order to improve the energy efficiency, and maybe make life easier.
 
  
 
